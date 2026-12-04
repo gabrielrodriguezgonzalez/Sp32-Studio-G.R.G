@@ -1,0 +1,26 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+# Vendored framework docs (React, React Router, TanStack Query) for agents; fetched, not authored.
+# Espressif's reference and its figures are kept: the deploy builds the datasheet reader from them.
+docs-llm/*
+!docs-llm/esp32-s3/
+docs-llm/esp32-s3/*
+!docs-llm/esp32-s3/ESP32-S3_REFERENCE.md
+!docs-llm/esp32-s3/images/
+.vercel
+.env*
+
+# Android build outputs and generated PWA assets
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
+*.apk
+*.aab
+*.keystore
