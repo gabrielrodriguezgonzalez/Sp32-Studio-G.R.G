@@ -51,11 +51,16 @@ El APK es un contenedor WebView que sirve la misma PWA desde los assets locales,
 
 ```sh
 pnpm build
-# copia dist/ a android/app/src/main/assets/www/
+
+# Opción A: Gradle (necesita descargar los plugins de Android)
 cd android
 ./gradlew assembleDebug
-# APK: app/build/outputs/apk/debug/app-debug.apk
+
+# Opción B: solo herramientas del SDK, sin Gradle (aapt2 + javac + d8 + apksigner)
+bash android/build-apk.sh
 ```
+
+En ambos casos el APK queda en `android/app/build/outputs/apk/debug/app-debug.apk`.
 
 El proyecto Android está en [`android/`](android/), con `applicationId` `com.gabrielrodriguezgonzalez.sp32studio`.
 
