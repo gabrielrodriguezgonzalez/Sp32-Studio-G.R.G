@@ -89,10 +89,6 @@
   "variants": {
     "label": "バリエーション"
   },
-  "source": {
-    "title": "このラボのコードをGitHubで開く",
-    "newTab": "（新しいタブで開きます）"
-  },
   "tabs": {
     "label": "レッスンの画面",
     "lab": "ラボをやる",

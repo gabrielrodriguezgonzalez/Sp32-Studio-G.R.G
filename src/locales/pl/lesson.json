@@ -95,10 +95,6 @@
   "variants": {
     "label": "Warianty"
   },
-  "source": {
-    "title": "Otwórz kod tego ćwiczenia na GitHubie",
-    "newTab": " (otwiera się w nowej karcie)"
-  },
   "tabs": {
     "label": "Widoki lekcji",
     "lab": "Zrób ćwiczenie",

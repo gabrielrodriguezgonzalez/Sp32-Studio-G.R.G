@@ -4,7 +4,6 @@ import { findTrack } from "@/content/tracks";
 import { CodeReader, ReaderSkeleton } from "@/features/code/reader/CodeReader";
 import { envOfCommand } from "@/features/code/queries";
 import { useLabCode } from "@/features/code/use-lab-code";
-import { LabSourceLink } from "@/features/lesson/LabSourceLink";
 import { LessonTabs } from "@/features/lesson/LessonTabs";
 import { VariantSwitch } from "@/features/lesson/VariantSwitch";
 import { LessonStepper } from "@/features/navigation/LessonStepper";
@@ -48,7 +47,6 @@ export function Component() {
               onChange={chooseVariant}
             />
           ) : null}
-          <LabSourceLink cmd={lesson.cmd} />
         </div>
       </div>
       <LessonTabs lesson={lesson} current="code" hideOnScroll />

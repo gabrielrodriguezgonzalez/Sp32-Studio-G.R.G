@@ -7,10 +7,6 @@ const EnvSchema = z.object({
   VITE_FIRMWARE_URL: z._default(z.string().check(z.minLength(1)), "./firmware/"),
   // "" turns the reference reader off (set by tools/reference when REFERENCE_FILE is absent).
   VITE_REFERENCE_URL: z._default(z.string(), "./reference/"),
-  VITE_LABS_SOURCE_URL: z._default(
-    z.string().check(z.minLength(1)),
-    "https://github.com/agharsallah/esp-labs/tree/main/labs/",
-  ),
   VITE_ON_VERCEL: z._default(z.string(), ""),
   VITE_LOG_LEVEL: z._default(z.enum(["debug", "info", "warn", "error", "silent"]), "info"),
   DEV: z.boolean(),
@@ -31,10 +27,6 @@ export const env = {
       : parsed.VITE_REFERENCE_URL.endsWith("/")
         ? parsed.VITE_REFERENCE_URL
         : `${parsed.VITE_REFERENCE_URL}/`,
-  /** Where each lab's PlatformIO project lives online, always ending in "/" (append the lab folder). */
-  labsSourceUrl: parsed.VITE_LABS_SOURCE_URL.endsWith("/")
-    ? parsed.VITE_LABS_SOURCE_URL
-    : `${parsed.VITE_LABS_SOURCE_URL}/`,
   /** Built for a Vercel deployment (set by vite.config.ts, not an env file). */
   onVercel: parsed.VITE_ON_VERCEL === "1",
   logLevel: parsed.VITE_LOG_LEVEL,

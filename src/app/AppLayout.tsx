@@ -49,7 +49,7 @@ export function AppLayout() {
             <Icon name="chip" size={20} />
           </span>
           <span>
-            <span className={styles.eyebrow}>esp-labs</span>
+            <span className={styles.eyebrow}>Sp32 Studio</span>
             <span className={styles.name}>
               <Trans
                 t={t}

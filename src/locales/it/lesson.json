@@ -93,10 +93,6 @@
   "variants": {
     "label": "Varianti"
   },
-  "source": {
-    "title": "Apri il codice di questo lab su GitHub",
-    "newTab": " (si apre in una nuova scheda)"
-  },
   "tabs": {
     "label": "Viste della lezione",
     "lab": "Fai il lab",

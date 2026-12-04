@@ -1,6 +1,6 @@
 import * as z from "zod/mini";
 
-// The firmware documents written by tools/firmware/vite-plugin.ts, validated when fetched.
+// The firmware documents written by public/firmware (prebuilt at publish time), validated when fetched.
 const Role = z.enum(["lab", "shared"]);
 
 export const FirmwareIndexSchema = z.object({

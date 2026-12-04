@@ -234,6 +234,14 @@
     "intro": "<b>ESP32-S3</b> için ücretsiz ve açık bir rehber: gerçek bir DevKitC-1 üzerinde kablolayıp yüklediğin uygulamalı laboratuvarlar, kartsız denenebilen simülatörler, 3D kart ve pin şeması, firmware'i satır satır açıklayan bir okuyucu ve okunur hâle getirilmiş çip veri sayfası.",
     "disclaimer": "Bu, Espressif ile bağlantılı olmayan ve onun tarafından onaylanmayan, resmî olmayan bağımsız bir projedir. Her laboratuvar gerçek bir kartta kurulup çalıştırılır, ancak kablolama, pin şemaları ve değerler gözden geçirilir, asla garanti edilmez: kartının üzerindeki yazılar ve Espressif'in kendi belgeleri her zaman önceliklidir.",
     "feedback": "Bir hata mı fark ettin, yoksa yeni bir laboratuvar mı istiyorsun? <issues>GitHub'da bir issue</issues> düzeltilmesinin en hızlı yolu.",
-    "inspired": "ESP32 Labs’ten (MIT) esinlenen bağımsız bir proje."
+    "inspired": "Gabriel Rodríguez González tarafından bir proje. MIT lisanslı."
+  },
+  "install": {
+    "title": "Sp32 Studio’yu yükle",
+    "text": "Tam ekran ve çevrimdışı bir uygulama olarak aç.",
+    "action": "Yükle",
+    "later": "Şimdi değil",
+    "ios": "iPhone veya iPad’de: Paylaş’a dokun ve “Ana Ekrana Ekle”yi seç.",
+    "manual": "Tarayıcı menüsünü aç ve “Uygulamayı yükle” veya “Ana Ekrana Ekle”yi seç."
   }
 }

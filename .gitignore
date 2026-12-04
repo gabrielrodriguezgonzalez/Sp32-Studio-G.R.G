@@ -24,3 +24,6 @@ android/app/src/main/assets/www/
 *.apk
 *.aab
 *.keystore
+
+# Local build output
+build.log

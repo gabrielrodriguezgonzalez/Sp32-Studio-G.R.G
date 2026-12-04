@@ -17,6 +17,15 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // Keep the browser's install offer even if it arrives before React mounts.
+      window.__sp32InstallPrompt = null;
+      window.addEventListener("beforeinstallprompt", function (event) {
+        event.preventDefault();
+        window.__sp32InstallPrompt = event;
+        window.dispatchEvent(new Event("sp32:install-available"));
+      });
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

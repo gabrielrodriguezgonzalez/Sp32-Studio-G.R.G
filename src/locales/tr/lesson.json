@@ -91,10 +91,6 @@
   "variants": {
     "label": "Varyasyonlar"
   },
-  "source": {
-    "title": "Bu deneyin kodunu GitHub'da aç",
-    "newTab": " (yeni sekmede açılır)"
-  },
   "tabs": {
     "label": "Ders görünümleri",
     "lab": "Deneyi yap",

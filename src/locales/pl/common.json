@@ -236,6 +236,14 @@
     "intro": "Darmowy, otwarty przewodnik po <b>ESP32-S3</b>: praktyczne laboratoria, które podłączasz i wgrywasz na prawdziwą płytkę DevKitC-1, symulatory do wypróbowania bez płytki, płytka w 3D z wyprowadzeniami, czytnik objaśniający firmware linia po linii i karta katalogowa układu w czytelnej formie.",
     "disclaimer": "To nieoficjalny, niezależny projekt, niezwiązany z firmą Espressif ani przez nią nie popierany. Każde laboratorium jest zbudowane i uruchomione na prawdziwej płytce, ale okablowanie, wyprowadzenia i wartości są sprawdzane, nigdy gwarantowane: oznaczenia na Twojej płytce i dokumenty Espressif są zawsze ważniejsze.",
     "feedback": "Widzisz błąd albo chcesz nowe laboratorium? <issues>Zgłoszenie na GitHubie</issues> to najszybszy sposób, by to naprawić.",
-    "inspired": "Niezależny projekt inspirowany ESP32 Labs (MIT)."
+    "inspired": "Projekt Gabriela Rodrígueza Gonzáleza. Licencja MIT."
+  },
+  "install": {
+    "title": "Zainstaluj Sp32 Studio",
+    "text": "Otwórz ją jako aplikację, na pełnym ekranie i offline.",
+    "action": "Zainstaluj",
+    "later": "Nie teraz",
+    "ios": "Na iPhone lub iPadzie: dotknij Udostępnij i wybierz „Dodaj do ekranu początkowego”.",
+    "manual": "Otwórz menu przeglądarki i wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu początkowego”."
   }
 }

@@ -89,10 +89,6 @@
   "variants": {
     "label": "變體"
   },
-  "source": {
-    "title": "在 GitHub 上開啟這個實驗的程式碼",
-    "newTab": "（在新分頁中開啟）"
-  },
   "tabs": {
     "label": "課程檢視",
     "lab": "做實驗",

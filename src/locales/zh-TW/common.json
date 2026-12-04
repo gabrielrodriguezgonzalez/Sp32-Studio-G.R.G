@@ -207,6 +207,14 @@
     "intro": "一份免費、開放的 <b>ESP32-S3</b> 指南：在真實的 DevKitC-1 上接線與燒錄的動手實驗、不需開發板就能試用的模擬器、3D 開發板與腳位圖、逐行解說韌體的閱讀器，以及變得好讀的晶片資料手冊。",
     "disclaimer": "這是非官方的獨立專案，與樂鑫（Espressif）無關，也未獲其認可。每個實驗都在真實開發板上搭建並執行，但接線、腳位圖與數值皆經審閱，而非保證：請一律以開發板上的絲印與樂鑫官方文件為準。",
     "feedback": "發現錯誤，或想要新的實驗？<issues>在 GitHub 上開 issue</issues> 是最快的修正方式。",
-    "inspired": "受 ESP32 Labs（MIT）啟發的獨立專案。"
+    "inspired": "由 Gabriel Rodríguez González 製作的專案。MIT 授權。"
+  },
+  "install": {
+    "title": "安裝 Sp32 Studio",
+    "text": "以全螢幕、離線方式作為應用程式開啟。",
+    "action": "安裝",
+    "later": "稍後",
+    "ios": "在 iPhone 或 iPad 上：點一下「分享」並選擇「加入主畫面」。",
+    "manual": "開啟瀏覽器選單，選擇「安裝應用程式」或「加入主畫面」。"
   }
 }

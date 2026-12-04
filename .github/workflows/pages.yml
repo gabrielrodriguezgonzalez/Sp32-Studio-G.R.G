@@ -21,12 +21,6 @@ jobs:
       - name: Checkout app
         uses: actions/checkout@v4
 
-      - name: Checkout firmware (for the code reader)
-        uses: actions/checkout@v4
-        with:
-          repository: agharsallah/esp-labs
-          path: esp-labs
-
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
@@ -44,7 +38,6 @@ jobs:
       - name: Build
         run: pnpm build
         env:
-          FIRMWARE_DIR: ${{ github.workspace }}/esp-labs
           SITE_URL: https://gabrielrodriguezgonzalez.github.io/Sp32-Studio-G.R.G/
 
       - name: Configure Pages

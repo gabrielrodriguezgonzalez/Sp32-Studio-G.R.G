@@ -43,8 +43,8 @@ mkdir -p build/gen build/classes build/dex "$OUT"
   --auto-add-overlay \
   --min-sdk-version 24 \
   --target-sdk-version 37 \
-  --version-code 2 \
-  --version-name 1.0.1
+  --version-code 3 \
+  --version-name 1.0.2
 
 echo "==> Compiling Java"
 javac -source 17 -target 17 -Xlint:-options \

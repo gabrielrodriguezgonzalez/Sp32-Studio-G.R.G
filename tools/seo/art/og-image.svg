@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14201c"/>
+
+  <!-- Copper leaving the chip's pins. -->
+  <g fill="none" stroke="#2a3a34" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M819 228H790L760 198M819 296H790L760 326"/>
+    <path d="M924 123V70L964 30H1040M992 123V90L1032 50H1200"/>
+    <path d="M924 400V440L884 480H850M992 400V450L1022 480H1080"/>
+    <path d="M1096 228H1130L1170 188H1200M1096 296H1130L1170 336H1200"/>
+  </g>
+  <g fill="#2a3a34">
+    <circle cx="760" cy="198" r="9"/><circle cx="760" cy="326" r="9"/>
+    <circle cx="1040" cy="30" r="9"/><circle cx="850" cy="480" r="9"/><circle cx="1080" cy="480" r="9"/>
+  </g>
+
+  <!-- The ESP32-S3 chip. -->
+  <g transform="translate(808 112) scale(13.636) translate(-5 -5)">
+    <g fill="none" stroke="#d4a24a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="10" y="10" width="12" height="12" rx="1.2" fill="#14201c"/>
+      <path d="M13.5 5.8v4.2M18.5 5.8v4.2M13.5 22v4.2M18.5 22v4.2M5.8 13.5h4.2M5.8 18.5h4.2M22 13.5h4.2M22 18.5h4.2"/>
+    </g>
+    <rect x="14" y="14" width="4" height="4" rx=".4" fill="#d4a24a"/>
+  </g>
+
+  <!-- Mark and wordmark. -->
+  <g transform="translate(80 72) scale(1.625)">
+    <rect x="1" y="1" width="30" height="30" rx="7.5" fill="#14201c" stroke="#2a3a34" stroke-width="2"/>
+    <g fill="none" stroke="#d4a24a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="10" y="10" width="12" height="12" rx="1.6"/>
+      <path d="M13.5 5.8v4.2M18.5 5.8v4.2M13.5 22v4.2M18.5 22v4.2M5.8 13.5h4.2M5.8 18.5h4.2M22 13.5h4.2M22 18.5h4.2"/>
+    </g>
+    <rect x="14" y="14" width="4" height="4" rx=".6" fill="#d4a24a"/>
+  </g>
+  <text x="146" y="107" font-family="DejaVu Sans Mono" font-weight="bold" font-size="22" letter-spacing="2" fill="#8fa39a">Sp32 Studio</text>
+
+  <text x="80" y="235" font-family="DejaVu Sans" font-weight="bold" font-size="84" fill="#d4a24a">Sp32 Studio</text>
+  <text x="80" y="323" font-family="DejaVu Sans" font-weight="bold" font-size="84" fill="#e9efe9">G.R.G</text>
+
+  <text x="80" y="376" font-family="DejaVu Sans" font-size="30" fill="#e9efe9" opacity="0.86">Wire it, flash it, watch it, then read the code.</text>
+  <text x="80" y="420" font-family="DejaVu Sans Mono" font-weight="bold" font-size="20" fill="#d4a24a">gabrielrodriguezgonzalez.github.io/Sp32-Studio-G.R.G</text>
+
+  <!-- Feature pills. -->
+  <g font-family="DejaVu Sans Mono" font-size="18" fill="#e9efe9">
+    <rect x="80" y="478" width="200" height="40" rx="20" fill="#14201c" fill-opacity="0.85" stroke="#2a3a34" stroke-width="2"/>
+    <text x="104" y="504">34 hands-on labs</text>
+    <rect x="292" y="478" width="178" height="40" rx="20" fill="#14201c" fill-opacity="0.85" stroke="#2a3a34" stroke-width="2"/>
+    <text x="316" y="504">Live simulators</text>
+    <rect x="482" y="478" width="216" height="40" rx="20" fill="#14201c" fill-opacity="0.85" stroke="#2a3a34" stroke-width="2"/>
+    <text x="506" y="504">3D board &amp; pinout</text>
+    <rect x="80" y="530" width="228" height="40" rx="20" fill="#14201c" fill-opacity="0.85" stroke="#2a3a34" stroke-width="2"/>
+    <text x="104" y="556">Firmware explained</text>
+    <rect x="320" y="530" width="252" height="40" rx="20" fill="#14201c" fill-opacity="0.85" stroke="#2a3a34" stroke-width="2"/>
+    <text x="344" y="556">The datasheet, readable</text>
+  </g>
+</svg>

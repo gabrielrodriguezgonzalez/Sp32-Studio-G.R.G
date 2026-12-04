@@ -3,6 +3,7 @@ import { lazy, Suspense } from "react";
 import { I18nextProvider } from "react-i18next";
 import { RouterProvider } from "react-router/dom";
 import { env } from "@/config/env";
+import { InstallBanner } from "@/features/install/InstallBanner";
 import { OfflineNotice } from "@/features/offline/OfflineNotice";
 import { i18n } from "@/i18n/i18n";
 import { queryClient } from "./query-client";
@@ -22,6 +23,7 @@ export function App() {
       <QueryClientProvider client={queryClient}>
         <RouterProvider router={router} />
         <OfflineNotice />
+        <InstallBanner />
         <VercelInsights />
         <Suspense>
           <QueryDevtools buttonPosition="bottom-left" />

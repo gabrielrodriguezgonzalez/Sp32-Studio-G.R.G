@@ -1,9 +1,9 @@
 {
   "name": "sp32-studio-grg",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "private": true,
   "license": "MIT",
-  "description": "Sp32 Studio G.R.G: the ESP32-S3 bench guide as a React app, PWA and Android app. Based on ESP32 Labs by Abderrahmen Gharsallah.",
+  "description": "Sp32 Studio G.R.G: guía de laboratorio del ESP32-S3 como PWA y app Android.",
   "type": "module",
   "engines": {
     "node": ">=24.14"
@@ -63,5 +63,6 @@
     "vitest": "5.0.5",
     "workbox-window": "7.4.1"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.23.0",
+  "author": "Gabriel Rodríguez González"
 }

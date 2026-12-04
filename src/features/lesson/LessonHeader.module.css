@@ -226,8 +226,3 @@
   background: var(--ok);
   transition: inline-size 0.4s ease;
 }
-
-/* Under the command, on its own line. */
-.source {
-  margin-top: 10px;
-}

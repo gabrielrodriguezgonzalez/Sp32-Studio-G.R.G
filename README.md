@@ -12,18 +12,30 @@
 
 ## Qué es
 
-Sp32 Studio G.R.G es un proyecto independiente de Gabriel Rodríguez González, inspirado en [ESP32 Labs: the bench guide](https://github.com/agharsallah/esp-labs-web) (MIT). La idea y muchas de las prácticas provienen de ese proyecto original; este repositorio agrega su propia marca, empaquetado Android y despliegue. Incluye:
+Sp32 Studio G.R.G es un proyecto de Gabriel Rodríguez González. Incluye:
 
 - **34 lecciones** de introducción, pantalla, Wi-Fi, RFID/NFC, Bluetooth LE y sonido.
 - **Simuladores en vivo** de cada práctica: monitor serie, botones, pantalla, tarjetas y sensores simulados.
 - **Placa ESP32-S3 DevKitC-1 en 3D** y pinout interactivo.
-- **Lector de código**: muestra el firmware real de [esp-labs](https://github.com/agharsallah/esp-labs) y lo explica línea por línea.
+- **Lector de código**: muestra el firmware de cada práctica y lo explica línea por línea.
 - **Datasheet** del ESP32-S3 curado y con citas a la referencia de Espressif.
-- **12 idiomas**, modo claro/oscuro y funcionamiento **offline** (PWA).
+- **12 idiomas**, modo claro/oscuro y funcionamiento **offline**.
+
+## Instalar como app
+
+La web es una **PWA instalable**. Al abrirla en el navegador aparece el aviso **Instalar Sp32 Studio**:
+
+- **Android / Chrome / Edge**: pulsa **Instalar** en el aviso. También puedes usar el menú del navegador → **Instalar aplicación**.
+- **iPhone / iPad (Safari)**: toca **Compartir** → **Añadir a pantalla de inicio**.
+- **Escritorio (Chrome / Edge)**: usa el icono de instalar de la barra de direcciones o el aviso de la app.
+
+Una vez instalada se abre a pantalla completa, con su propio icono y sin conexión.
+
+Si prefieres un APK, descárgalo desde la [última release](https://github.com/gabrielrodriguezgonzalez/Sp32-Studio-G.R.G/releases/latest).
 
 ## Cómo funciona el simulador (importante)
 
-No es un emulador del chip ni ejecuta el firmware compilado. Cada simulador es un componente de React que **reimplementa en TypeScript el comportamiento del firmware** de esa práctica: parsea los comandos del monitor serie, mantiene el estado (por ejemplo `off`, `on`, `blink`, `fade`, `sos`), calcula el PWM y dibuja el LED o la pantalla. El firmware C++ real solo se usa para el lector de código, que lo analiza en tiempo de compilación.
+No es un emulador del chip ni ejecuta el firmware compilado. Cada simulador es un componente de React que **reimplementa en TypeScript el comportamiento del firmware** de esa práctica: parsea los comandos del monitor serie, mantiene el estado (por ejemplo `off`, `on`, `blink`, `fade`, `sos`), calcula el PWM y dibuja el LED o la pantalla. El firmware C++ real se usa para el lector de código, que lo analiza en tiempo de compilación.
 
 Por eso los laboratorios sirven para aprender y practicar sin placa, pero **no controlan hardware real**: para Wi-Fi, RFID, BLE o sonido reales hace falta el ESP32-S3 y los módulos.
 
@@ -32,8 +44,6 @@ Por eso los laboratorios sirven para aprender y practicar sin placa, pero **no c
 Requisitos: Node 24.14+ y pnpm.
 
 ```sh
-# El lector de código necesita el repo de firmware al lado
-git clone https://github.com/agharsallah/esp-labs.git
 git clone https://github.com/gabrielrodriguezgonzalez/Sp32-Studio-G.R.G.git
 cd Sp32-Studio-G.R.G
 
@@ -43,7 +53,7 @@ pnpm build      # PWA estática en dist/
 pnpm preview    # sirve dist/
 ```
 
-Para compilar con el lector de código, `FIRMWARE_DIR` debe apuntar al checkout de `esp-labs` (por defecto `../esp-labs`).
+El código de las prácticas ya está incluido en `public/firmware/`; no hace falta descargar ningún repositorio externo para compilar el lector de código.
 
 ## App Android
 
@@ -69,13 +79,8 @@ El proyecto Android está en [`android/`](android/), con `applicationId` `com.ga
 - **GitHub Pages**: el workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) compila la PWA y la publica en cada push a `main`.
 - **APK**: se adjunta a la release correspondiente.
 
-## Atribución y licencia
+## Licencia
 
-Este es un proyecto independiente cuya **idea y base de prácticas** se tomaron de **ESP32 Labs**:
-
-- Proyecto de referencia: <https://github.com/agharsallah/esp-labs-web> y <https://github.com/agharsallah/esp-labs>
-- Licencia original: **MIT** (se conserva el aviso de copyright en `LICENSE`)
-
-Se conserva el aviso de copyright y el texto de la [LICENSE](LICENSE). Los cambios propios de este repositorio (nombre, empaquetado Android, despliegue) también se publican bajo MIT.
+MIT. Consulta [LICENSE](LICENSE).
 
 El texto de la referencia del ESP32-S3 pertenece a Espressif. ESP32 y ESP32-S3 son marcas de Espressif Systems; este proyecto no está afiliado a Espressif.

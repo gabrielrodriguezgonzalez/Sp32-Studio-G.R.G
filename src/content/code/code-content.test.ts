@@ -1,11 +1,11 @@
-import { resolve } from "node:path";
+import { readFileSync, readdirSync } from "node:fs";
+import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { analyze } from "@/domain/code/analyze";
 import { createGlossary } from "@/domain/code/glossary";
 import { writtenStops } from "@/domain/code/tour";
 import { isActive, type LessonEntry } from "@/domain/lesson";
 import { envOfCommand } from "@/features/code/queries";
-import { collectFirmware } from "../../../tools/firmware/collect";
 import { bleLessons } from "../lessons/ble";
 import { displayLessons } from "../lessons/display";
 import { introLessons } from "../lessons/intro";
@@ -15,10 +15,21 @@ import { wifiLessons } from "../lessons/wifi";
 import { GLOSSARY } from "./glossary";
 import { TOURS } from "./tours";
 
-// The guide and the firmware live side by side: these checks keep them in step.
-// Vitest runs from the project folder; the esp-labs checkout sits next to it.
-const firmwareDir = process.env.FIRMWARE_DIR ?? "../esp-labs";
-const firmware = collectFirmware(resolve(process.cwd(), firmwareDir));
+interface FirmwareFile {
+  readonly path: string;
+  readonly text: string;
+}
+interface FirmwareEnv {
+  readonly env: string;
+  readonly files: readonly FirmwareFile[];
+}
+
+// The reader's lab code ships prebuilt in public/firmware; these checks keep it in step with the
+// lessons without needing a separate firmware checkout.
+const firmwareDir = resolve(process.cwd(), process.env.FIRMWARE_DIR ?? "public/firmware");
+const firmware: FirmwareEnv[] = readdirSync(firmwareDir)
+  .filter((name) => name.endsWith(".json") && name !== "index.json")
+  .map((name) => JSON.parse(readFileSync(join(firmwareDir, name), "utf8")) as FirmwareEnv);
 const byEnv = new Map(firmware.map((e) => [e.env, e]));
 
 describe("code content", () => {
