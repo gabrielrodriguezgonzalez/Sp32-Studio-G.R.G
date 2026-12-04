@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "ESP32-S3 Bench Guide",
+    "title": "Sp32 Studio G.R.G",
     "description": "Lerne den ESP32-S3 in der Praxis: Labs zum Verdrahten und Flashen, Live-Simulatoren, ein 3D-Board mit Pinbelegung, die Firmware Zeile für Zeile erklärt und ein lesbares Datenblatt.",
     "loading": "Lade den Bench-Guide…",
     "loadingSettings": "Lade Einstellungen…"
@@ -26,12 +26,12 @@
     "new": "Neu"
   },
   "titles": {
-    "home": "ESP32-S3 Bench Guide · Praxis-Labs, Simulatoren und Pinbelegung",
-    "lesson": "{{id}} · {{title}} · ESP32-S3 Bench Guide",
-    "code": "{{id}}-Code · {{title}} · ESP32-S3 Bench Guide",
-    "parts": "Bauteil-Bibliothek · ESP32-S3 Bench Guide",
-    "settings": "Einstellungen · ESP32-S3 Bench Guide",
-    "chip": "{{page}} · Datenblatt · ESP32-S3 Bench Guide"
+    "home": "Sp32 Studio G.R.G · Praxis-Labs, Simulatoren und Pinbelegung",
+    "lesson": "{{id}} · {{title}} · Sp32 Studio G.R.G",
+    "code": "{{id}}-Code · {{title}} · Sp32 Studio G.R.G",
+    "parts": "Bauteil-Bibliothek · Sp32 Studio G.R.G",
+    "settings": "Einstellungen · Sp32 Studio G.R.G",
+    "chip": "{{page}} · Datenblatt · Sp32 Studio G.R.G"
   },
   "routeError": {
     "code": "Fehler",

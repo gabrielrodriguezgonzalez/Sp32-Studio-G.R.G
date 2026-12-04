@@ -26,7 +26,7 @@ export const SITE: Site = {
   shortName: "Sp32 Studio",
   title: "Sp32 Studio G.R.G · ESP32-S3 labs, simulators and pinout",
   description:
-    "Learn the ESP32-S3 hands-on: 32 labs you wire and flash, live simulators, a 3D board and pinout, the firmware explained line by line, and a readable datasheet. Based on ESP32 Labs by Abderrahmen Gharsallah.",
+    "Learn the ESP32-S3 hands-on: 34 labs you wire and flash, live simulators, a 3D board and pinout, the firmware explained line by line, and a readable datasheet. Based on ESP32 Labs by Abderrahmen Gharsallah.",
   repo: "https://github.com/gabrielrodriguezgonzalez/Sp32-Studio-G.R.G",
   author: {
     name: "Abderrahmen Gharsallah",

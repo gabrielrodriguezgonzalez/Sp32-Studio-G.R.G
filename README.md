@@ -1,6 +1,6 @@
 # Sp32 Studio G.R.G
 
-**Guía de laboratorio del ESP32-S3: 32 lecciones, simuladores en vivo, placa 3D, pinout, lector de firmware y datasheet.**
+**Guía de laboratorio del ESP32-S3: 34 lecciones, simuladores en vivo, placa 3D, pinout, lector de firmware y datasheet.**
 
 [![Abrir la PWA](https://img.shields.io/badge/abrir_la_app-gh--pages-1f7a55?style=for-the-badge)](https://gabrielrodriguezgonzalez.github.io/Sp32-Studio-G.R.G/)
 [![Descargar APK](https://img.shields.io/badge/descargar-APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/gabrielrodriguezgonzalez/Sp32-Studio-G.R.G/releases/latest)
@@ -14,7 +14,7 @@
 
 Sp32 Studio es una copia fiel, con atribución, de [ESP32 Labs: the bench guide](https://github.com/agharsallah/esp-labs-web) de Abderrahmen Gharsallah. Incluye:
 
-- **32 lecciones** de introducción, pantalla, Wi-Fi, RFID/NFC, Bluetooth LE y sonido.
+- **34 lecciones** de introducción, pantalla, Wi-Fi, RFID/NFC, Bluetooth LE y sonido.
 - **Simuladores en vivo** de cada práctica: monitor serie, botones, pantalla, tarjetas y sensores simulados.
 - **Placa ESP32-S3 DevKitC-1 en 3D** y pinout interactivo.
 - **Lector de código**: muestra el firmware real de [esp-labs](https://github.com/agharsallah/esp-labs) y lo explica línea por línea.

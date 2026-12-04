@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "ESP32-S3 Bench Guide",
+    "title": "Sp32 Studio G.R.G",
     "description": "Learn the ESP32-S3 hands-on: labs you wire and flash, live simulators, a 3D board and pinout, the firmware explained line by line, and a readable datasheet.",
     "loading": "Loading the bench guide…",
     "loadingSettings": "Loading settings…"
@@ -26,12 +26,12 @@
     "new": "New"
   },
   "titles": {
-    "home": "ESP32-S3 Bench Guide · Hands-on labs, simulators and pinout",
-    "lesson": "{{id}} · {{title}} · ESP32-S3 Bench Guide",
-    "code": "{{id}} code · {{title}} · ESP32-S3 Bench Guide",
-    "parts": "Parts library · ESP32-S3 Bench Guide",
-    "settings": "Settings · ESP32-S3 Bench Guide",
-    "chip": "{{page}} · Datasheet · ESP32-S3 Bench Guide"
+    "home": "Sp32 Studio G.R.G · Hands-on labs, simulators and pinout",
+    "lesson": "{{id}} · {{title}} · Sp32 Studio G.R.G",
+    "code": "{{id}} code · {{title}} · Sp32 Studio G.R.G",
+    "parts": "Parts library · Sp32 Studio G.R.G",
+    "settings": "Settings · Sp32 Studio G.R.G",
+    "chip": "{{page}} · Datasheet · Sp32 Studio G.R.G"
   },
   "routeError": {
     "code": "Error",
