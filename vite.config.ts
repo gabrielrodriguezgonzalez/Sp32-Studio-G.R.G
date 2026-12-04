@@ -4,7 +4,6 @@ import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { loadEnv } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
 import { defineConfig } from "vitest/config";
-import { contributorsPlugin } from "./tools/contributors/vite-plugin.ts";
 import { firmwarePlugin } from "./tools/firmware/vite-plugin.ts";
 import { referencePlugin } from "./tools/reference/vite-plugin.ts";
 import { webManifest } from "./tools/seo/head.ts";
@@ -39,8 +38,6 @@ export default defineConfig(({ mode }) => ({
         ),
       ),
     }),
-    // The about dialog thanks the repo's contributors, fetched from GitHub when the build starts.
-    contributorsPlugin({ repo: "agharsallah/esp-labs-web" }),
     // Title, description, link previews, hreflang, structured data, robots.txt and sitemap.xml.
     seoPlugin({ site: siteFor(mode) }),
     // Offline: a service worker precaches the app (every route, lesson, widget and language), the

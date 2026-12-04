@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { AUTHOR_LINKS, COFFEE_URL, ISSUES_URL, isOutside } from "./about-links";
+import { ISSUES_URL, isOutside } from "./about-links";
 
 describe("about links", () => {
   it("are all https", () => {
-    for (const href of [...AUTHOR_LINKS.map((l) => l.href), COFFEE_URL, ISSUES_URL]) {
-      expect(new URL(href).protocol).toBe("https:");
-    }
+    expect(new URL(ISSUES_URL).protocol).toBe("https:");
   });
 });
 

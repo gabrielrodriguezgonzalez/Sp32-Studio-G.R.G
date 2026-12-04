@@ -26,23 +26,19 @@ export const SITE: Site = {
   shortName: "Sp32 Studio",
   title: "Sp32 Studio G.R.G · ESP32-S3 labs, simulators and pinout",
   description:
-    "Learn the ESP32-S3 hands-on: 34 labs you wire and flash, live simulators, a 3D board and pinout, the firmware explained line by line, and a readable datasheet. Based on ESP32 Labs by Abderrahmen Gharsallah.",
+    "Learn the ESP32-S3 hands-on: 34 labs you wire and flash, live simulators, a 3D board and pinout, the firmware explained line by line, and a readable datasheet. Inspired by ESP32 Labs (MIT).",
   repo: "https://github.com/gabrielrodriguezgonzalez/Sp32-Studio-G.R.G",
   author: {
-    name: "Abderrahmen Gharsallah",
-    url: "https://github.com/agharsallah",
-    x: "@abderrahmen_g",
-    sameAs: [
-      "https://github.com/agharsallah",
-      "https://www.linkedin.com/in/gharsallah/",
-      "https://x.com/abderrahmen_g",
-    ],
+    name: "Gabriel Rodríguez González",
+    url: "https://github.com/gabrielrodriguezgonzalez",
+    x: "",
+    sameAs: ["https://github.com/gabrielrodriguezgonzalez"],
   },
   image: {
     path: "og-image.png",
     width: 1200,
     height: 630,
-    alt: "ESP32-S3 Bench Guide: a gold chip on a green circuit board, with hands-on labs, live simulators, a 3D board and pinout, the firmware explained and the datasheet made readable.",
+    alt: "Sp32 Studio G.R.G: a gold ESP32-S3 chip on a green circuit board, with hands-on labs, live simulators, a 3D board and pinout, the firmware explained and the datasheet made readable.",
   },
   colours: { light: "#eef1f0", dark: "#0f1513", board: "#14201c" },
 };

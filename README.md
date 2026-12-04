@@ -12,7 +12,7 @@
 
 ## Qué es
 
-Sp32 Studio es una copia fiel, con atribución, de [ESP32 Labs: the bench guide](https://github.com/agharsallah/esp-labs-web) de Abderrahmen Gharsallah. Incluye:
+Sp32 Studio G.R.G es un proyecto independiente de Gabriel Rodríguez González, inspirado en [ESP32 Labs: the bench guide](https://github.com/agharsallah/esp-labs-web) (MIT). La idea y muchas de las prácticas provienen de ese proyecto original; este repositorio agrega su propia marca, empaquetado Android y despliegue. Incluye:
 
 - **34 lecciones** de introducción, pantalla, Wi-Fi, RFID/NFC, Bluetooth LE y sonido.
 - **Simuladores en vivo** de cada práctica: monitor serie, botones, pantalla, tarjetas y sensores simulados.
@@ -71,11 +71,10 @@ El proyecto Android está en [`android/`](android/), con `applicationId` `com.ga
 
 ## Atribución y licencia
 
-Este proyecto es una copia modificada de **ESP32 Labs**:
+Este es un proyecto independiente cuya **idea y base de prácticas** se tomaron de **ESP32 Labs**:
 
-- Código original: <https://github.com/agharsallah/esp-labs-web> y <https://github.com/agharsallah/esp-labs>
-- Autor original: **Abderrahmen Gharsallah** (<https://github.com/agharsallah>)
-- Licencia original: **MIT**
+- Proyecto de referencia: <https://github.com/agharsallah/esp-labs-web> y <https://github.com/agharsallah/esp-labs>
+- Licencia original: **MIT** (se conserva el aviso de copyright en `LICENSE`)
 
 Se conserva el aviso de copyright y el texto de la [LICENSE](LICENSE). Los cambios propios de este repositorio (nombre, empaquetado Android, despliegue) también se publican bajo MIT.
 
