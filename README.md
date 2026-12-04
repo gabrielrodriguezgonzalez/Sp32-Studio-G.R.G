@@ -9,6 +9,8 @@
 > **App web:** <https://gabrielrodriguezgonzalez.github.io/Sp32-Studio-G.R.G/>
 >
 > **APK Android:** <https://github.com/gabrielrodriguezgonzalez/Sp32-Studio-G.R.G/releases/latest>
+>
+> **Proyecto vinculado:** [Ensy estudio Sp32 G.R.G](https://gabrielrodriguezgonzalez.github.io/Ensy-estudio-Sp32-G.R.G/) — lecciones ESP32/ESP32-S3/ESP8266 y constructor de circuitos libre.
 
 ## Qué es
 

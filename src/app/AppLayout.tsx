@@ -89,6 +89,15 @@ export function AppLayout() {
       </main>
       <p className={styles.foot}>
         {t("layout.footnote")} <Link to="/parts">{t("layout.partsLink")}</Link>
+        <span aria-hidden="true"> · </span>
+        <a
+          href="https://gabrielrodriguezgonzalez.github.io/Ensy-estudio-Sp32-G.R.G/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Abrir Ensy estudio Sp32 G.R.G: lecciones y constructor de circuitos ESP32"
+        >
+          Ensy estudio Sp32 G.R.G
+        </a>
       </p>
       <BackToTop />
       <ScrollRestoration />
