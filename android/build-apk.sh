@@ -43,8 +43,8 @@ mkdir -p build/gen build/classes build/dex "$OUT"
   --auto-add-overlay \
   --min-sdk-version 24 \
   --target-sdk-version 37 \
-  --version-code 1 \
-  --version-name 1.0.0
+  --version-code 2 \
+  --version-name 1.0.1
 
 echo "==> Compiling Java"
 javac -source 17 -target 17 -Xlint:-options \
@@ -67,7 +67,7 @@ else
   echo "    zipalign not runnable on this CPU, signing the aapt2 output directly"
 fi
 
-KEY=build/debug.keystore
+KEY="$ROOT/debug.keystore"
 if [ ! -f "$KEY" ]; then
   keytool -genkeypair -keystore "$KEY" -storepass android -keypass android \
     -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" \
